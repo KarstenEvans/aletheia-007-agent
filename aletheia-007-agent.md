@@ -1,7 +1,7 @@
 ---
 title: "Aletheia 007 Agent"
 system_id: "aletheia-007-agent"
-version: "1.3-pilot"
+version: "1.4-pilot"
 status: "working-pilot"
 language: "en-GB"
 jurisdiction_default: "ask-user"
@@ -406,3 +406,9 @@ Deployment must test on GitHub Pages using a real browser, including clipboard p
 ## Self-check browser improvement — 2026-12-06
 
 The canonical browser application is `aletheia-007-agent.htm`; `index.html` redirects to it for GitHub Pages root access. Existing username APIs, session tracker, export and request builder are retained. The new SELF CHECK form accepts an optional self-owned name, email, username, jurisdiction and limited context. It creates an editable read-only AI handoff; the application does not perform these wider searches itself. The optional actions checkbox requests proposed actions and drafts only after user-confirmed matches. It does not authorise sending. Verify recipients independently and seek fresh per-action approval. Never put self-check data in a public repository. Deployment and browser QA remain to be verified.
+
+## Browser self-check workflow — 1.4 source candidate (6 December 2026)
+
+The self-check form is session-only and consent-gated. Optional own name, email, telephone and username; at least one. Choose ChatGPT (default), Gemini, DeepSeek, Claude, Qwen, Copilot or another AI. Direct Google self-search sends only the chosen field; the AI handoff copies a prompt and opens a provider, and the user pastes. No API scan is implied. Existing public username checks and case tracker remain.
+
+Free-first search, one bounded Walkabout, manual HIBP email check and Google Results about you, dated redacted report, confirmed-case removal drafts, per-recipient informed approval, available email connector or mailto fallback, optional weekly calendar reminder. Optional private plaintext .md and .rep exports use date-based filenames rather than raw identifiers. The .rep contains pasted AI report text, not fabricated findings. No silent data storage, blanket sending, automatic weekly emails or third-party profiling. No browser or live Pages verification yet.
