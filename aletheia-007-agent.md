@@ -1,7 +1,7 @@
 ---
 title: "Aletheia 007 Agent"
 system_id: "aletheia-007-agent"
-version: "1.2.0-pilot"
+version: "1.3-pilot"
 status: "working-pilot"
 language: "en-GB"
 jurisdiction_default: "ask-user"
@@ -16,6 +16,8 @@ last_trust_check: "2026-09-14"
 ---
 
 # Aletheia 007 Agent
+
+[Aletheia Protocol](https://github.com/KarstenEvans/aletheia-protocol) · [Thalia Protocol](https://github.com/KarstenEvans/thalia-protocol/blob/main/THALIA_PROTOCOL.md)
 
 **An Aletheia 007 agent for your digital footprint: find exposure, verify matches, and pursue removal—with your permission.**
 
@@ -399,3 +401,8 @@ Deployment must test on GitHub Pages using a real browser, including clipboard p
 
 - **1.2.0-pilot (12 November 2026):** deployed application files with limited live public-username lookups, editable local case tracker, draft builder, AI-provider handoff and encrypted case export; document the remaining gaps.
 - **1.1.0-draft:** behaviour, safeguards and Odysseus interface, as previously defined.
+
+
+## Self-check browser improvement — 2026-12-06
+
+The canonical browser application is `aletheia-007-agent.htm`; `index.html` redirects to it for GitHub Pages root access. Existing username APIs, session tracker, export and request builder are retained. The new SELF CHECK form accepts an optional self-owned name, email, username, jurisdiction and limited context. It creates an editable read-only AI handoff; the application does not perform these wider searches itself. The optional actions checkbox requests proposed actions and drafts only after user-confirmed matches. It does not authorise sending. Verify recipients independently and seek fresh per-action approval. Never put self-check data in a public repository. Deployment and browser QA remain to be verified.
