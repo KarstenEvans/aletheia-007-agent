@@ -8,6 +8,7 @@
   <title>Aletheia 007 Agent | Public Exposure & Privacy Requests</title>
   <link rel="canonical" href="https://karstenevans.github.io/aletheia-007-agent/aletheia-007-agent.htm">
   <link rel="stylesheet" href="./styles.css">
+  <style>.nav-menu{position:relative}.nav-menu summary{cursor:pointer;padding:10px;border:1px solid #3d5c6e;border-radius:8px}.topbar .nav-menu nav{position:absolute;right:0;top:100%;display:grid;gap:8px;min-width:180px;background:#101f31;padding:14px;border:1px solid #3d5c6e;border-radius:10px;z-index:50}.self-fields{border:0;padding:0;margin:0;min-width:0}.self-fields:disabled{opacity:.6}.self-fields input:not([type=checkbox]){width:100%;background:#0b1929;color:var(--ink);border:1px solid #3d5c6e;border-radius:10px;padding:12px}#self-tools[hidden]{display:none}</style>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -15,37 +16,36 @@
   <header class="site-header">
     <div class="shell topbar">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">007</span><span>ALETHEIA <strong>AGENT</strong><small>Privacy intelligence for everyone</small></span></a>
-      <nav aria-label="Main navigation"><a href="#self-check">Self check</a><a href="#scan">Discover</a><a href="#cases">Case tracker</a><a href="#handoff">AI handoff</a><a href="#resources">Help</a></nav>
+      <details class="nav-menu"><summary>☰ Menu</summary><nav aria-label="Main navigation"><a href="#self-check">Self check</a><a href="#scan">Discover</a><a href="#cases">Case tracker</a><a href="#handoff">AI handoff</a><a href="#resources">Help</a><a href="./aletheia-007-agent-rsc.htm">Resources</a></nav></details>
     </div>
   </header>
   <main id="main">
-    <section id="top" class="hero shell">
-      <div class="eyebrow">FREE-FIRST · PROVIDER-NEUTRAL · HUMAN CONTROL</div>
-      <h1>Who can see <em>your digital footprint?</em></h1>
-      <p class="lede">Find public username profiles, collect evidence, prepare lawful removal requests and take a case to the AI you already use. No account required. Nothing is submitted to a data broker automatically.</p>
-      <div class="hero-actions"><a class="button primary" href="#self-check">Start my check <span aria-hidden="true">↗</span></a><a class="button subtle" href="#handoff">Use my AI instead</a></div>
-      <div class="trust-grid">
-        <div><strong>READ ONLY</strong><span>Public lookups, no account recovery</span></div>
-        <div><strong>SESSION ONLY</strong><span>No analytics or server-side case storage</span></div>
-        <div><strong>APPROVAL FIRST</strong><span>No emails, forms or removals sent by this app</span></div>
-      </div>
-    </section>
+    <section id="top" class="hero shell" style="padding:24px 0 8px"><h1 style="font-size:clamp(2rem,5vw,3.2rem);margin:0 0 8px">Aletheia 007 Agent</h1><p class="lede">Check your own digital footprint, review removal options and recheck — free-first, with your chosen AI.</p></section>
     <div class="shell workspace">
 <section class="panel" id="self-check">
   <div class="section-heading"><div><span class="step">00 / SELF CHECK</span><h2>What can the internet see about me?</h2><p>Free-first personal exposure report using your preferred AI. This is a handoff, not an automatic full-web scan.</p></div></div>
   <form id="self-form" autocomplete="off">
-    <div class="form-grid">
-      <label>My name (optional)<input id="self-name" maxlength="120" autocomplete="off"></label>
-      <label>My email (optional)<input id="self-email" type="email" maxlength="254" autocomplete="off"></label>
-      <label>My public username (optional)<input id="self-handle" maxlength="80" autocomplete="off"></label>
-      <label>Country or jurisdiction (optional)<input id="self-country" maxlength="80" autocomplete="off"></label>
-      <label>Optional disambiguation (city or organisation only)<input id="self-context" maxlength="120" autocomplete="off"></label>
-    </div>
-    <p class="fineprint">These fields stay in this tab until you choose to copy a prompt and paste it into your selected AI. The hosted AI and any chosen public search service may receive the identifiers. Never enter passwords, identity documents or private records. No automatic email lookup or breach database access.</p>
-    <label class="consent"><input id="self-authority" type="checkbox" required> These are my own details, and I authorise a limited public self-check.</label>
-    <label class="consent"><input id="self-actions" type="checkbox"> Include a proposed action plan and, only after I confirm a match, editable removal or correction email drafts.</label>
-    <div class="button-row"><button class="button primary" type="submit">Prepare my self-check</button><button class="button subtle" type="reset">Clear self-check fields</button></div>
+    <p class="fineprint">Only enter your own details. No passwords, identity documents or private records. This app does not save these fields automatically. Google receives the chosen search term when you click Google; your AI receives the prompt only when you paste it. Those services may retain queries or chat history.</p>
+    <label class="consent"><input id="self-authority" type="checkbox" required> These are my own details and I want to check them.</label>
+    <fieldset class="self-fields" id="self-fields" disabled>
+      <div class="form-grid">
+        <label>My name (optional)<input id="self-name" type="text" maxlength="120" autocomplete="off"></label>
+        <label>My email (optional)<input id="self-email" type="email" maxlength="254" autocomplete="off"></label>
+        <label>My telephone (optional)<input id="self-phone" type="tel" maxlength="40" autocomplete="off"></label>
+        <label>My public username (optional)<input id="self-handle" type="text" maxlength="80" autocomplete="off"></label>
+        <label>Country or jurisdiction (optional)<input id="self-country" type="text" maxlength="80" autocomplete="off"></label>
+        <label>Optional city or organisation for matching<input id="self-context" type="text" maxlength="120" autocomplete="off"></label>
+        <label>Choose AI<select id="self-provider"><option value="chatgpt">ChatGPT</option><option value="gemini">Gemini</option><option value="deepseek">DeepSeek</option><option value="claude">Claude</option><option value="qwen">Qwen</option><option value="copilot">Copilot</option><option value="other">Other AI (copy only)</option></select></label>
+        <label>Google self-search field<select id="self-google-field"><option value="self-name">Name</option><option value="self-email">Email</option><option value="self-phone">Telephone</option><option value="self-handle">Username</option></select></label>
+      </div>
+      <label class="consent"><input id="self-actions" type="checkbox"> Help me remove confirmed exposure: prepare removal requests and offer to send after I review each recipient and message.</label>
+      <div class="button-row"><button class="button primary" type="submit">Start self-check with my AI</button><button class="button subtle" type="button" id="self-google">Google myself</button><button class="button subtle" type="button" id="self-prepare">Prepare / review only</button></div>
+    </fieldset><button class="button subtle" type="reset">Clear self-check fields</button>
   </form>
+  <div id="self-tools" hidden><p class="fineprint">Optional private plaintext exports. Do not share publicly.</p>
+    <div class="button-row"><button type="button" class="button subtle" id="self-download-md">Save AI prompt (.md)</button><button type="button" class="button subtle" id="self-recheck">Weekly calendar reminder (.ics)</button></div>
+    <label for="self-report">Paste your AI report here (optional)</label><textarea id="self-report" rows="6" placeholder="Paste your findings, not passwords or identity documents."></textarea><button type="button" class="button subtle" id="self-download-rep">Save private report (.rep)</button>
+  </div>
   <div id="self-message" class="notice" role="status" aria-live="polite">Nothing is transmitted automatically.</div>
   <p class="fineprint">For known breaches use <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a> directly with your own email. For eligible search removals use <a href="https://myactivity.google.com/results-about-you" target="_blank" rel="noopener noreferrer">Google Results about you</a>. Neither service covers the entire internet.</p>
 </section>
@@ -93,14 +93,14 @@
         <label for="request-text" class="editor-label">Review and edit before copying</label>
         <textarea id="request-text" rows="9" placeholder="A draft appears here after you confirm a case." spellcheck="true"></textarea>
         <label class="consent"><input id="approval-check" type="checkbox"> I have reviewed the recipient, content and any sensitive details. I approve preparing this copy for my own use. No request is submitted.</label>
-        <div class="button-row"><button type="button" id="copy-request" class="button primary" disabled>Copy approved request</button><button type="button" id="open-source" class="button subtle" disabled>Open case website</button></div>
+        <div class="button-row"><button type="button" id="copy-request" class="button primary" disabled>Copy approved request</button><button type="button" id="open-source" class="button subtle" disabled>Open case website</button><button type="button" id="self-mailto" class="button subtle">Open approved email draft</button></div>
         <div id="request-message" class="notice" role="status" aria-live="polite">Your approval is required before copying the draft or opening the target.</div>
       </section>
       <section class="panel" id="handoff">
         <div class="section-heading"><div><span class="step">04 / AI HANDOFF</span><h2>Take 007 to your preferred AI</h2><p>No AI API key, subscription or provider lock-in. Read and review what will be shared first.</p></div><span class="chip">Copy + open</span></div>
         <div class="form-grid">
           <label>AI task <select id="ai-task"><option value="discover">Find official removal routes</option><option value="analyse">Analyse my case evidence</option><option value="draft">Draft a specific removal request</option><option value="followup">Plan a follow-up or recheck</option></select></label>
-          <label>My AI provider <select id="ai-provider"><option value="chatgpt">ChatGPT</option><option value="deepseek">DeepSeek</option><option value="gemini">Gemini</option><option value="claude">Claude</option><option value="other">Another AI (copy only)</option></select></label>
+          <label>My AI provider <select id="ai-provider"><option value="chatgpt">ChatGPT</option><option value="gemini">Gemini</option><option value="deepseek">DeepSeek</option><option value="claude">Claude</option><option value="qwen">Qwen</option><option value="copilot">Copilot</option><option value="other">Other AI (copy only)</option></select></label>
         </div>
         <label for="ai-prompt">Editable AI handoff</label>
         <textarea id="ai-prompt" rows="12" spellcheck="false" aria-describedby="handoff-warning"></textarea>
