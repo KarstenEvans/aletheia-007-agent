@@ -6,7 +6,7 @@ A privacy-first specification for checking a user's own public name, email, user
 
 [Open resource page (deployment pending verification)](https://karstenevans.github.io/aletheia-007-agent/aletheia-007-agent-rsc.htm) · [Download the HTML file](https://raw.githubusercontent.com/KarstenEvans/aletheia-007-agent/main/aletheia-007-agent-rsc.htm)
 
-## Current status: working browser pilot (v1.3 source candidate)
+## Current status: working browser pilot (v1.4 source candidate)
 
 **[Open 007 application (deployment pending verification)](https://karstenevans.github.io/aletheia-007-agent/)**. The source implements a free, browser-based application with user-triggered read-only GitHub/GitLab public username checks, a session-only case tracker, editable removal drafts, AI handoffs and JSON/CSV/encrypted export. It is **not** a full internet search engine, autonomous agent, encrypted storage vault, scheduler, email sender or guaranteed deletion service. Browser/API availability must be checked on the deployed site.
 
@@ -37,7 +37,7 @@ Planned Swindon.org.uk location: <https://swindon.org.uk/resources/aletheia-007-
 
 Open the [app](https://karstenevans.github.io/aletheia-007-agent/) and select a public handle, or load `aletheia-007-agent.md` into a compatible AI or agent environment. Before accepting a name or email address, the runtime must disclose whether processing is local, hosted, or unknown and identify any external services receiving the query.
 
-The named .htm application is the canonical browser entry; index.html redirects to it. The -rsc.htm file is the companion resource page. The new SELF CHECK form prepares an editable handoff for self-owned name/email/username checks and optional proposed actions. Live deployment and browser testing remain to be verified.
+The named .htm application is the canonical browser entry; index.html redirects to it. The -rsc.htm file is the companion resource page. The SELF CHECK form accepts optional own name/email/phone/username, requires consent, provides direct selected-field Google search and copies a prompt to the chosen AI. It supports private .md/.rep exports, approved mail drafts and an optional weekly calendar file. No automatic full-web scan, email sending or scheduling is implied. Live deployment and browser testing remain to be verified.
 
 ## Licence
 
