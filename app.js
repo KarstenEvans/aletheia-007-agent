@@ -238,10 +238,10 @@
   function clearSelfHandoff() {
     if (selfHandoff) { selfHandoff = false; refreshPrompt(); }
   }
-  $('self-form').addEventListener('reset', () => {
+  $('self-form')?.addEventListener('reset', () => {
     clearSelfHandoff(); show('self-message', 'Self-check fields cleared. Previously copied or pasted data must be cleared separately.');
   });
-  $('self-form').addEventListener('submit', e => {
+  $('self-form')?.addEventListener('submit', e => {
     e.preventDefault();
     const identifiers = { name: $('self-name').value.trim(), email: $('self-email').value.trim(), username: $('self-handle').value.trim(), jurisdiction: $('self-country').value.trim(), context: $('self-context').value.trim() };
     if (!$('self-authority').checked || ![identifiers.name, identifiers.email, identifiers.username].some(Boolean)) {
@@ -401,7 +401,7 @@
   }
   $('clear').addEventListener('click', () => {
     if (!confirm('Clear all username results, requests and cases in this browser tab?')) return;
-    $('self-form').reset();
+    $('self-form')?.reset();
     state.cases = []; state.findings = []; state.username = ''; state.lastRun = '';
     $('username').value = ''; $('request-text').value = ''; invalidateApproval();
     renderCases(); renderFindings(); platformLeads(''); refreshPrompt();
